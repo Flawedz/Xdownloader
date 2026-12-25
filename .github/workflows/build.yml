@@ -1,4 +1,4 @@
-name: Aquarius
+name: Build APK
 
 on:
   workflow_dispatch:
